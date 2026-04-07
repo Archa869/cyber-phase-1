@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessory Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Accessory Shop</h1>
+    <p>Find the perfect accessory for your style!</p>
+  </header>
+
+  <!-- Toggle Button -->
+  <div class="toggle-container">
+    <button id="toggleBtn">Hide Images</button>
+  </div>
+
+  <!-- Shop Section -->
+  <section class="shop-section" id="productsSection">
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Parmigiani-Pantographe.jpg?v=1755196736" alt="Watch">
+        <p>Classic Watch</p>
+        <p>$99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnx07sxPAps7jKDTcu-Gw8YlL_J_G7rHEknA&s" alt="Necklace">
+        <p>Elegant Necklace</p>
+        <p>$79</p>
+      </div>
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGEWPjdOCWsiqP3WlYovL8rQJTBz5oGyem9Q&s" alt="Bracelet">
+        <p>Stylish Bracelet</p>
+        <p>$49</p>
+      </div>
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2d9_kFLy9ulJ4GB1MiFPapnPO6jxz8NWSlQ&s" alt="Ring">
+        <p>Gold Ring</p>
+        <p>$129</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login Form at the End -->
+  <section class="login-section">
+    <h2>Login to Accessory Shop</h2>
+    <form id="loginForm">
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p id="loginMessage"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
